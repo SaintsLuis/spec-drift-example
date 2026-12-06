@@ -6,4 +6,4 @@ export function canReturn(deliveredAt: Date, now = new Date()): boolean {
 }
 
 // BR-06: restocking fee on opened items
-export const RESTOCKING_FEE = 0.15;
+export const RESTOCKING_FEE = 0.15; // 15%
